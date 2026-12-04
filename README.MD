@@ -30,7 +30,7 @@ omarchy theme set the-witcher
 - **Mode:** Dark
 - **Icons:** `Yaru-red` (via `icons.theme`)
 - **Active Window Border:** 45° gradient from Igni Ember Gold (`#d49b3e`) to Blood & Wine Crimson (`#a63d38`)
-- **Wallpaper:** `backgrounds/geralt-kaer-morhen.jpg` (1376×768)
+- **Wallpapers:** 6 custom dark wallpapers (1376×768) in `backgrounds/` (Geralt, Ciri, Triss, Yennefer, Jaskier)
 
 ## Color Palette
 
@@ -58,4 +58,10 @@ omarchy theme set the-witcher
 
 - `colors.toml` — Complete Omarchy color palette (used by Omarchy to theme terminals, bar, Neovim, Helix, btop, Chromium, and Hyprland borders)
 - `icons.theme` — Icon theme (`Yaru-red`)
-- `backgrounds/geralt-kaer-morhen.jpg` — Desktop wallpaper
+- `backgrounds/` — 6 desktop wallpapers:
+  - `geralt-kaer-morhen.jpg` — Geralt overlooking Kaer Morhen
+  - `geralt-velen-ruins.jpg` — Geralt in rain-slicked Velen ruins
+  - `ciri-elder-blood.jpg` — Ciri channeling Elder Blood
+  - `triss-novigrad.jpg` — Triss Merigold over Novigrad
+  - `yennefer-skellige.jpg` — Yennefer on the cliffs of Skellige
+  - `jaskier-oxenfurt.jpg` — Jaskier the bard in Oxenfurt
