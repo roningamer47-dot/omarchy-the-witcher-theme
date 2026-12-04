@@ -1,0 +1,43 @@
+# The Witcher — Omarchy Theme Palette
+# Inspired by Kaer Morhen twilight, Wolf School steel, Igni amber, and Blood & Wine crimson
+
+mode = "dark"
+
+# Primary accents & UI chrome (Igni Ember Gold + Wolf Medallion Steel)
+accent = "#d49b3e"
+selection = "#323944"
+muted = "#5a5e66"
+
+# Surfaces (Kaer Morhen night slate & dark Witcher leather)
+background = "#13161b"
+dark_background = "#0f1216"
+darker_background = "#0a0c0f"
+lighter_background = "#1d2229"
+
+# Text (Weathered parchment & Geralt's silver-ash)
+foreground = "#dcd5c9"
+dark_foreground = "#70747d"
+light_foreground = "#c4bdb1"
+bright_foreground = "#efe9dd"
+
+# Window & shell borders (Igni Gold -> Blood & Wine Crimson)
+hyprland_active_border = "rgba(d49b3eee) rgba(a63d38ee) 45deg"
+hyprland_inactive_border = "rgba(2b323baa)"
+
+# Base palette (Witcher Signs, Alchemy & Steel)
+red = "#b8433e"
+orange = "#cf773b"
+yellow = "#d49b3e"
+green = "#789962"
+cyan = "#689ca6"
+blue = "#6484a8"
+magenta = "#9e6b99"
+brown = "#7a5338"
+
+# Bright palette
+bright_red = "#d95b52"
+bright_yellow = "#e5b560"
+bright_green = "#94b87c"
+bright_cyan = "#85b9c4"
+bright_blue = "#82a3c7"
+bright_magenta = "#bc88b7"
